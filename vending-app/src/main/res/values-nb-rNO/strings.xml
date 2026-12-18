@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">microG-følgeapp</string>
+    <string name="app_name">mattyG-følgeapp</string>
     <string name="toast_installed">microG-følgeappen kan ikke brukes alene. Åpnet microG-tjenesteinnstillinger istedenfor.</string>
     <string name="toast_not_installed">microG-følgeappen kan ikke brukes alene. Installer microG-tjenestene for å bruke microG.</string>
     <string name="license_notification_channel_name">Lisensvarsler</string>

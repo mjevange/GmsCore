@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Trợ lý microG</string>
+    <string name="app_name">Trợ lý mattyG</string>
     <string name="toast_installed">Trợ lý microG không thể hoạt động độc lập. Chuyển hướng sang cài đặt microG Services.</string>
     <string name="toast_not_installed">Trợ lý microG không thể hoạt động độc lập. Vui lòng cài đặt microG Services để tiếp tục sử dụng.</string>
     <string name="license_notification_channel_name">Thông báo giấy phép</string>

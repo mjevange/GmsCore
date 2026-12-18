@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">microG Companion</string>
+    <string name="app_name">mattyG Companion</string>
     <string name="toast_not_installed">microG Companion müstəqil istifadə edilə bilməz. microG istifadə etmək üçün microG Xidmətlərin quraşdır.</string>
     <string name="license_notification_channel_description">Tətbiq lisenziyasını təsdiqləməyə çalışdıqda xəbərdar edir, lakin siz heç bir Google hesabına daxil olmamısınız.</string>
     <string name="license_notification_sign_in">Daxil ol</string>

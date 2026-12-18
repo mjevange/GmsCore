@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Acompanhante do microG</string>
+    <string name="app_name">Acompanhante do mattyG</string>
     <string name="toast_installed">O acompanhante do microG não pode ser utilizado sozinho. Abrindo as configurações dos Serviços microG.</string>
     <string name="toast_not_installed">O acompanhante do microG não pode ser utilizado sozinho. Instale os Serviços microG para utilizar o microG.</string>
     <string name="license_notification_channel_name">Notificações de licença</string>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="license_notification_ignore">Huwag pansinin</string>
-    <string name="app_name">Kasamahan ng microG</string>
+    <string name="app_name">Kasamahan ng mattyG</string>
     <string name="toast_installed">Hindi magagamit ang Kasamahan ng microG nang nakapag-iisa. Binuksan na lang ang mga setting ng Mga Serbisyo ng microG sa halip.</string>
     <string name="toast_not_installed">Hindi magagamit ang Kasamahan ng microG nang nakapag-iisa. Paki-install ang Mga Serbisyo ng microG para gamitin ang microG.</string>
     <string name="license_notification_channel_name">Mga notification ng lisensya</string>

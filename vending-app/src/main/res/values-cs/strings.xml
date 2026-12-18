@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Doprovodná aplikace microG</string>
+    <string name="app_name">Doprovodná aplikace mattyG</string>
     <string name="toast_installed">Doprovodnou aplikaci microG nelze používat samostatně. Namísto toho byla otevřena Nastavení microG.</string>
     <string name="toast_not_installed">Doprovodnou aplikaci microG nelze používat samostatně. Pro používání microG si nainstalujte Služby microG.</string>
     <string name="license_notification_channel_name">Oznámení o licencích</string>

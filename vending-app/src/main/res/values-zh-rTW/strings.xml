@@ -40,7 +40,7 @@
     <string name="license_notification_body">如果應用程式出現異常行為，請登入您購買該應用程式的 Google 帳戶。</string>
     <string name="license_notification_sign_in">登入</string>
     <string name="license_notification_ignore">忽略</string>
-    <string name="app_name">microG Companion</string>
+    <string name="app_name">mattyG Companion</string>
     <string name="toast_not_installed">microG Companion 無法單獨使用。請安裝 microG Services 以使用 microG。</string>
     <string name="download_notification_attachment_file">%s 的附加檔案</string>
     <string name="download_notification_tips">正在下載</string>

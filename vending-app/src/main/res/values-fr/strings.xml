@@ -6,7 +6,7 @@
     <string name="license_notification_sign_in">S\'identifier</string>
     <string name="license_notification_channel_name">Notifications de licence</string>
     <string name="license_notification_ignore">Ignorer</string>
-    <string name="app_name">Compagnon microG</string>
+    <string name="app_name">Compagnon mattyG</string>
     <string name="pay_disabled">Pay actuellement impossible</string>
     <string name="confirm_purchase">Confirmer l\'achat</string>
     <string name="error_network">Non connecté à internet. Merci de vérifier que le Wi-Fi ou les données mobiles sont actifs et réessayer.</string>

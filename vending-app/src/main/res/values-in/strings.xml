@@ -3,7 +3,7 @@
     <string name="toast_installed">microG Companion tidak dapat digunakan secara mandiri. Sebagai gantinya, pengaturan microG Services dibuka.</string>
     <string name="toast_not_installed">microG Companian tidak dapat digunakan secara sendirian. Mohon install microG Services untuk menggunakan microG.</string>
     <string name="license_notification_channel_name">Pemberitahuan lisensi</string>
-    <string name="app_name">microG Companion</string>
+    <string name="app_name">mattyG Companion</string>
     <string name="license_notification_channel_description">Memberi tahu saat aplikasi mencoba memvalidasi lisensinya, tetapi Anda tidak masuk ke akun Google manapun.</string>
     <string name="license_notification_title">%1$s tidak dapat memverifikasi lisensi</string>
     <string name="license_notification_body">Jika aplikasi bermasalah, masuk ke akun Google yang Anda gunakan untuk membeli aplikasi tersebut.</string>

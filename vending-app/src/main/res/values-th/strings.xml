@@ -3,7 +3,7 @@
     <string name="license_notification_title">%1$s ไม่สามารถตรวจสอบใบอนุญาตได้</string>
     <string name="license_notification_body">หากแอปทำงานผิดปกติ ให้ลงชื่อเข้าใช้ด้วยบัญชี Google ที่คุณใช้ซื้อแอปนี้</string>
     <string name="license_notification_sign_in">เข้าสู่ระบบ</string>
-    <string name="app_name">microG Companion</string>
+    <string name="app_name">mattyG Companion</string>
     <string name="toast_installed">microG Companion ไม่สามารถใช้งานโดยลำพังได้ ให้เปิดการตั้งค่าบริการจาก microG ก่อน</string>
     <string name="toast_not_installed">microG Companion ไม่สามารถติดตั้งและใช้งานเพียงตัวเดียวได้ โปรดติดตั้ง บริการของ microG เพื่อเข้าใช้งาน</string>
     <string name="license_notification_channel_name">การแจ้งเตือนใบอนุญาต</string>

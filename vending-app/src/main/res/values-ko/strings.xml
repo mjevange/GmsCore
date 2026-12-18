@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">microG Companion</string>
+    <string name="app_name">mattyG Companion</string>
     <string name="toast_installed">microG Companion은 독립적으로 사용될 수 없습니다. microG 서비스 설정을 대신 열었습니다.</string>
     <string name="toast_not_installed">microG Companion은 독립적으로 사용될 수 없습니다. microG를 사용하려면 microG 서비스를 설치해 주세요.</string>
     <string name="license_notification_channel_name">라이선스 알림</string>

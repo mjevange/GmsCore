@@ -14,8 +14,8 @@
   ~ See the License for the specific language governing permissions and
   ~ limitations under the License.
   --><resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="gms_app_name">microG Services</string>
-    <string name="gms_settings_name">microG 設定</string>
+    <string name="gms_app_name">mattyG Services</string>
+    <string name="gms_settings_name">mattyG 設定</string>
     <string name="just_a_sec">稍等一下…</string>
     <string name="google_account_label">Google</string>
     <string name="ask_permission_tos">繼續操作即表示您允許此應用程式與 Google 依據其各自的服務條款與隱私權政策使用您的資訊。</string>

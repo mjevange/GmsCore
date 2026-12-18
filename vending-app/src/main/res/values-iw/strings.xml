@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">microG Companion</string>
+    <string name="app_name">mattyG Companion</string>
     <string name="toast_installed">לא ניתן להשתמש ב-microG Companion באופן עצמאי. במקום זאת נפתחו הגדרות שירותי microG.</string>
     <string name="toast_not_installed">לא ניתן להשתמש ב-microG Companion באופן עצמאי. התקן את שירותי microG כדי להשתמש ב-microG.</string>
     <string name="license_notification_channel_name">התראות רישיון</string>
