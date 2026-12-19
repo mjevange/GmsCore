@@ -513,6 +513,26 @@ internal suspend fun executeSyncFlow(
     val firstResponse = executeSyncRpc(context, syncRequest, syncCall)
     coroutineContext.ensureActive()
     Log.d(TAG, "Sync response: ${firstResponse.responses.size} verifications")
+    Log.d(
+        TAG,
+        "Sync response details: clientAuthStatus=${firstResponse.client_auth_status}, " +
+            "nextSyncTime=${firstResponse.next_sync_time}, " +
+            "hasDroidguardToken=${firstResponse.droidguard_token != null}"
+    )
+    firstResponse.responses.forEachIndexed { index, response ->
+        val verification = response.verification
+        val unverified = verification?.unverified_info
+        Log.d(
+            TAG,
+            "Sync response[$index]: status=${verification?.status}, " +
+                "error=${response.error?.code}/${response.error?.message}, " +
+                "unverifiedReason=${unverified?.reason}, " +
+                "retryAfter=${unverified?.retry_after_time}, " +
+                "unverifiedMethod=${unverified?.challenge_method}, " +
+                "challengeType=${verification?.pending_verification_info?.challenge?.type}, " +
+                "challengePreference=${verification?.challenge_preference}"
+        )
+    }
     ConstellationStateStore.storeSyncResponse(context, firstResponse)
 
     val keyStatus = firstResponse.client_auth_status
@@ -714,7 +734,12 @@ private suspend fun processSyncResponse(
         }
 
         if (finalVerification.state != Verification.State.VERIFIED) {
-            Log.w(TAG, "Unverified. State: ${finalVerification.state}")
+            Log.w(
+                TAG,
+                "Unverified. State: ${finalVerification.state}, status=${finalVerification.status}, " +
+                    "reason=${finalVerification.unverified_info?.reason}, " +
+                    "retryAfter=${finalVerification.unverified_info?.retry_after_time}"
+            )
 
             if (!request.includeUnverified) {
                 return@mapNotNull null
