@@ -88,8 +88,22 @@ operator fun TelephonyInfo.Companion.invoke(context: Context, subscriptionId: In
         sim_state = simState,
         service_state = getServiceState(targetTm),
         sim_carrier_id = getSimCarrierId(targetTm),
-        is_embedded = false
+        is_embedded = isEmbeddedSubscription(subscriptionManager, subscriptionId)
     )
+}
+
+@SuppressLint("MissingPermission")
+private fun isEmbeddedSubscription(
+    subscriptionManager: SubscriptionManager?,
+    subscriptionId: Int
+): Boolean {
+    if (Build.VERSION.SDK_INT < Build.VERSION_CODES.P || subscriptionId < 0) return false
+    return try {
+        subscriptionManager?.getActiveSubscriptionInfo(subscriptionId)?.isEmbedded == true
+    } catch (e: Exception) {
+        Log.w("TelephonyInfoBuilder", "Could not tell whether subscription is embedded", e)
+        false
+    }
 }
 
 private fun getSmsCapability(

@@ -510,6 +510,16 @@ internal suspend fun executeSyncFlow(
 ): Array<PhoneNumberVerification> = withContext(Dispatchers.IO) {
     val initiallyAuthenticated = syncRequest.header_?.client_auth != null
     val initialPublicKey = syncRequest.header_?.client_info?.client_public_key
+    syncRequest.verifications.forEachIndexed { index, verification ->
+        val telephony = verification.telephony_info
+        Log.d(
+            TAG,
+            "Sync request[$index]: smsCapability=${telephony?.sms_capability}, simState=${telephony?.sim_state}, " +
+                "serviceState=${telephony?.service_state}, connectivity=${telephony?.connectivity_state}, " +
+                "embedded=${telephony?.is_embedded}, simCarrierId=${telephony?.sim_carrier_id}, " +
+                "methods=${verification.challenge_preference?.capabilities}"
+        )
+    }
     val firstResponse = executeSyncRpc(context, syncRequest, syncCall)
     coroutineContext.ensureActive()
     Log.d(TAG, "Sync response: ${firstResponse.responses.size} verifications")
